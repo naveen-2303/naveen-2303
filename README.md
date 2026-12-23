@@ -9,6 +9,7 @@ I study application security and penetration testing. My projects also explore h
 | Project | What to look for |
 | --- | --- |
 | [WebShield](https://github.com/naveen-2303/webshield) | I built the Java gateway, protected application, shared types and JavaFX dashboard. Five offline checks cover allow, flag and block decisions. |
+| [Temporal Graph-Based Network Intrusion Prediction](https://github.com/naveen-2303/temporal-intrusion-demo) | I developed this research project independently. The public demo shows how five connection-history features feed a PyTorch model using synthetic events. |
 | [Mini IDS](https://github.com/naveen-2303/ccc_project) | A C++ prototype that scans logs for suspicious patterns |
 | [SecureCache](https://github.com/naveen-2303/securecache) | I built the synthetic address traces and regression tests for this team simulator |
 | [HOST Dispatcher](https://github.com/naveen-2303/host-dispatcher) | I implemented per-process memory accounting and its tests for this C team project |
